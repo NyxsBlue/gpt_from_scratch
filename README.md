@@ -1,1 +1,1 @@
-under work atm 
+just some practice w karpathy's nn series
